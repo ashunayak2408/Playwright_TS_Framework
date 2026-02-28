@@ -1,0 +1,53 @@
+{"timestamp":"12:45:46 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Logger Demo Suite"}
+{"timestamp":"12:45:46 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Logger Demo Suite"}
+{"timestamp":"12:45:46 28-02-2026","level":"INFO","message":"Starting execution Test Case : loggerTester.spec.ts › Logger Demo Suite › should pass - green log"}
+{"timestamp":"12:45:46 28-02-2026","level":"INFO","message":"Starting execution Test Case : loggerTester.spec.ts › Logger Demo Suite › should pass - Orange log"}
+{"timestamp":"12:45:49 28-02-2026","level":"INFO","message":"This is an info log - green","executionId":"323dded9-807e-4133-b17f-b8f321e47342"}
+{"timestamp":"12:45:49 28-02-2026","level":"INFO","message":"This is an info log - blue","executionId":"323dded9-807e-4133-b17f-b8f321e47342"}
+{"timestamp":"12:45:49 28-02-2026","level":"INFO","message":"This is an info log - orange","executionId":"197cba4e-ed3f-4816-ad8c-247b353f0a3a"}
+{"timestamp":"12:45:49 28-02-2026","level":"INFO","message":"This is an info log - saffron","executionId":"197cba4e-ed3f-4816-ad8c-247b353f0a3a"}
+{"timestamp":"12:46:39 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Logger Demo Suite"}
+{"timestamp":"12:46:39 28-02-2026","level":"INFO","message":"Starting execution Test Case : loggerTester.spec.ts › Logger Demo Suite › should pass - green log"}
+{"timestamp":"12:46:41 28-02-2026","level":"INFO","message":"This is an info log - green","executionId":"820a863c-fb18-40e9-b0b5-8c51dc0d3834"}
+{"timestamp":"12:46:41 28-02-2026","level":"INFO","message":"This is an info log - blue","executionId":"820a863c-fb18-40e9-b0b5-8c51dc0d3834"}
+{"timestamp":"12:46:41 28-02-2026","level":"INFO","message":"Starting execution Test Case : loggerTester.spec.ts › Logger Demo Suite › should pass - Orange log"}
+{"timestamp":"12:46:41 28-02-2026","level":"INFO","message":"This is an info log - orange","executionId":"4fe0574d-ee0c-496e-8a5a-a20a05ed6e7e"}
+{"timestamp":"12:46:41 28-02-2026","level":"INFO","message":"This is an info log - saffron","executionId":"4fe0574d-ee0c-496e-8a5a-a20a05ed6e7e"}
+{"timestamp":"16:08:16 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Testing Framework Suite"}
+{"timestamp":"16:08:16 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing"}
+{"timestamp":"16:08:18 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:08:20 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:08:20 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:08:20 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing Hello"}
+{"timestamp":"16:08:20 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:08:22 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:08:22 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:08:38 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Testing Framework Suite"}
+{"timestamp":"16:08:38 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing"}
+{"timestamp":"16:08:39 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:08:40 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:08:40 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:08:41 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing Hello"}
+{"timestamp":"16:08:41 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:08:43 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:08:43 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:10:24 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Testing Framework Suite"}
+{"timestamp":"16:10:24 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing"}
+{"timestamp":"16:10:24 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:10:26 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:10:26 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:10:26 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing Hello"}
+{"timestamp":"16:10:27 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:10:29 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:10:29 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:15:26 28-02-2026","level":"INFO","message":"Starting execution Test Suite : Testing Framework Suite"}
+{"timestamp":"16:15:26 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing"}
+{"timestamp":"16:15:27 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:15:29 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:15:29 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:15:30 28-02-2026","level":"INFO","message":"Typing into element completed"}
+{"timestamp":"16:15:30 28-02-2026","level":"INFO","message":"Starting execution Test Case : testFrameWork.spec.ts › Testing Framework Suite › Browser Actions Testing Hello"}
+{"timestamp":"16:15:30 28-02-2026","level":"INFO","message":"Navigating to URL","url":"https://www.google.com"}
+{"timestamp":"16:15:32 28-02-2026","level":"INFO","message":"Navigation completed","currentUrl":"https://www.google.com/"}
+{"timestamp":"16:15:32 28-02-2026","level":"INFO","message":"Typing into element","textLength":20}
+{"timestamp":"16:15:32 28-02-2026","level":"INFO","message":"Typing into element completed"}
