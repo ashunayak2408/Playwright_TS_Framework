@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 7
+    },
+    "auditLog": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\.dd564fd397453e68688af607b1823330beac3316-audit.json",
+    "files": [
+        {
+            "date": 1772300541360,
+            "name": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\error-2026-02-28.log",
+            "hash": "8a28d357634f24401cfe79cdd03b80fed65fa2fce0ab7048ab98de4ba5c7d4a3"
+        }
+    ],
+    "hashType": "sha256"
+}
