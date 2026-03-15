@@ -6,9 +6,14 @@
     "auditLog": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\.63f903e400840d1d61bec42a92840c3641b0b68d-audit.json",
     "files": [
         {
-            "date": 1772300541357,
-            "name": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\application-2026-02-28.log",
-            "hash": "4aff9514911bb5e9a314a03a057c67159998129e0bff4d6d90dcb9255466525d"
+            "date": 1773549675991,
+            "name": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\application-2026-03-15.log",
+            "hash": "5e15d86206e0c95cbb8f92559876ca8afb9d8a3a9a8b424c68b27542e3e2774d"
+        },
+        {
+            "date": 1773600922126,
+            "name": "D:\\GitHubProject\\Playwright_TS_Framework\\logs\\application-2026-03-16.log",
+            "hash": "1886e213d8ac94a8938dd282d1bfb5e37cf03c0e9f8c405c1a70ac6bc76f8a36"
         }
     ],
     "hashType": "sha256"
